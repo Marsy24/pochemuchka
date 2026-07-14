@@ -1,0 +1,14 @@
+node_modules
+.next
+.turbo
+.vercel
+out
+build
+dist
+coverage
+
+next-env.d.ts
+pnpm-lock.yaml
+
+*.min.js
+*.min.css
