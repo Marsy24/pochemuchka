@@ -1,7 +1,6 @@
 const questions = [
   { id: 1, title: "Зачем нужен Next.js?" },
   { id: 2, title: "Почему TypeScript исчезает в runtime?" },
-  { id: 3, title: "Когда нужен Zod?" },
 ];
 
 export default function HomePage() {
